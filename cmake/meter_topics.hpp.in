@@ -1,0 +1,9 @@
+#pragma once
+#include <array>
+#include <cstdint>
+@meter_headers@
+namespace combat::meter_topics {
+inline constexpr auto ids = std::to_array<std::uint32_t>({@meter_values@});
+template<std::uint32_t Id> struct Topic;
+@meter_types@
+} // namespace combat::meter_topics
